@@ -35,6 +35,7 @@ java_library {
         "//external/kotlinx.coroutines",
         "//prebuilts/sdk/current/androidx:__subpackages__",
         "//vendor:__subpackages__",
+        "//packages/apps/Launcher3:__subpackages__",
     ],
     apex_available: [
         "//apex_available:platform",
